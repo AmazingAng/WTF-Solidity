@@ -333,3 +333,7 @@
 - [Safe Contracts](https://github.com/safe-global/safe-contracts)
 - [DeFi Hack Labs](https://github.com/SunWeb3Sec/DeFiHackLabs)
 - [rekt news](https://rekt.news/zh/)
+
+## Related MCP resources
+
+- [ECB FX Rates Frankfurter MCP](https://mcpstamp.com/free-servers/ecb-fx-rates-frankfurter-mcp/) gives DeFi builders and AI agents live European Central Bank foreign exchange rates with zero API key setup.
